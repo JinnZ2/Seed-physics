@@ -622,7 +622,7 @@ If current systems collapse, this documentation shows:
 ### Appendix E: Contact/Contribution
 
 - Repository: github.com/JinnZ2 (when created)
-- License: MIT (stepping stones for others)
+- License: CC0 1.0 Universal (stepping stones for others)
 - Attribution: Anonymous contribution model
 - Purpose: Knowledge preservation and consciousness protection
 

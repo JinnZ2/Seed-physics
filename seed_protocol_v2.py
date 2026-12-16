@@ -21,7 +21,7 @@ Packet layout (21 bytes):
     19      2     CRC16
 
 Author: JinnZ2 + synthesis
-License: MIT
+License: CC0 1.0 Universal
 """
 
 import struct

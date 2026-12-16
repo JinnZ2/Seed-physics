@@ -12,7 +12,7 @@ Usage:
     python seed_mesh_udp.py
 
 Author: JinnZ2 + synthesis
-License: MIT
+License: CC0 1.0 Universal
 """
 
 import socket

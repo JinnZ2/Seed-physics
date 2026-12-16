@@ -4,7 +4,7 @@
     "name": "seed-physics",
     "description": "40-bit seed expansion — octahedral encoding, deterministic physics, identity system",
     "repository": "JinnZ2/Seed-physics",
-    "license": "MIT",
+    "license": "CC0-1.0",
     "standalone": true
   },
 

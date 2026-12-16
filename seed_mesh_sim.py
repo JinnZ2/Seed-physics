@@ -10,7 +10,7 @@ Simulates a network of seed nodes that:
 Includes gradient-based routing test.
 
 Author: JinnZ2 + synthesis
-License: MIT
+License: CC0 1.0 Universal
 """
 
 import numpy as np
