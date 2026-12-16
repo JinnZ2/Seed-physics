@@ -11,7 +11,7 @@ Usage:
     python seed_udp.py recv    # listen and reconstruct
 
 Author: JinnZ2 + synthesis
-License: MIT
+License: CC0 1.0 Universal
 """
 
 import socket
