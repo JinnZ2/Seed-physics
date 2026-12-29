@@ -212,6 +212,10 @@ MIT. Use it, modify it, build on it.
 *"The seed doesn't describe the structure. It IS the structure at minimum energy."*
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
